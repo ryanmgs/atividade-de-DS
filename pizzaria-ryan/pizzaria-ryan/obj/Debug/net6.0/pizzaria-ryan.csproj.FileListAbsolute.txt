@@ -1,0 +1,15 @@
+C:\Users\etec\source\repos\pizzaria-ryan\pizzaria-ryan\obj\Debug\net6.0\pizzaria-ryan.csproj.AssemblyReference.cache
+C:\Users\etec\source\repos\pizzaria-ryan\pizzaria-ryan\obj\Debug\net6.0\pizzaria-ryan.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\etec\source\repos\pizzaria-ryan\pizzaria-ryan\obj\Debug\net6.0\pizzaria-ryan.AssemblyInfoInputs.cache
+C:\Users\etec\source\repos\pizzaria-ryan\pizzaria-ryan\obj\Debug\net6.0\pizzaria-ryan.AssemblyInfo.cs
+C:\Users\etec\source\repos\pizzaria-ryan\pizzaria-ryan\obj\Debug\net6.0\pizzaria-ryan.csproj.CoreCompileInputs.cache
+C:\Users\etec\source\repos\pizzaria-ryan\pizzaria-ryan\bin\Debug\net6.0\pizzaria-ryan.exe
+C:\Users\etec\source\repos\pizzaria-ryan\pizzaria-ryan\bin\Debug\net6.0\pizzaria-ryan.deps.json
+C:\Users\etec\source\repos\pizzaria-ryan\pizzaria-ryan\bin\Debug\net6.0\pizzaria-ryan.runtimeconfig.json
+C:\Users\etec\source\repos\pizzaria-ryan\pizzaria-ryan\bin\Debug\net6.0\pizzaria-ryan.dll
+C:\Users\etec\source\repos\pizzaria-ryan\pizzaria-ryan\bin\Debug\net6.0\pizzaria-ryan.pdb
+C:\Users\etec\source\repos\pizzaria-ryan\pizzaria-ryan\obj\Debug\net6.0\pizzaria-ryan.dll
+C:\Users\etec\source\repos\pizzaria-ryan\pizzaria-ryan\obj\Debug\net6.0\refint\pizzaria-ryan.dll
+C:\Users\etec\source\repos\pizzaria-ryan\pizzaria-ryan\obj\Debug\net6.0\pizzaria-ryan.pdb
+C:\Users\etec\source\repos\pizzaria-ryan\pizzaria-ryan\obj\Debug\net6.0\pizzaria-ryan.genruntimeconfig.cache
+C:\Users\etec\source\repos\pizzaria-ryan\pizzaria-ryan\obj\Debug\net6.0\ref\pizzaria-ryan.dll
